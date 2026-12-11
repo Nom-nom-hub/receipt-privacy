@@ -32,21 +32,26 @@ internet access, so it cannot send your data anywhere. There is no account, no c
 analytics and no advertising.</p>
 
 <h2>1. Who we are</h2>
-<p>RECEIPT is an Android application published by <strong>{{DEVELOPER_NAME}}</strong> on Google
+<p>RECEIPT is an Android application published by <strong>TalkUp inc</strong> on Google
 Play. For any question about this policy or about your data, write to
-<strong>{{SUPPORT_EMAIL}}</strong>.</p>
+<strong>teckmillion17@gmail.com</strong>.</p>
 
 <h2>2. What the app stores</h2>
 <p>RECEIPT stores only what you put into it, plus the settings you choose:</p>
 <ul>
   <li>Files you import or capture: images, PDFs, audio, video and documents.</li>
   <li>Text notes you write.</li>
-  <li>Text read from the files you import, used for search and for the RECALL answers.</li>
-  <li>Details you add yourself: titles, dates, people, places, tags and collections.</li>
+  <li>Text from text files and notes you import or write, used for search and for RECALL.</li>
+  <li>Details you add yourself: titles, dates, people, tags and collections.</li>
   <li>App settings: app lock on or off, watched folders, appearance.</li>
+  <li>Photo dates and orientation read from image metadata (EXIF) on the device, so records sort
+  correctly. No location data is read or stored.</li>
+  <li>RECALL searches your records on the device. If you install a local model file, it is stored
+  encrypted on the device and never transmitted.</li>
 </ul>
 <p>All of it stays in the app's private storage on your device. File contents and the search
-index are encrypted with keys held in the Android Keystore, which does not leave the device.
+index are encrypted at rest; the keys are protected by the Android Keystore and never leave the
+device.
 The app writes nothing to a server, because it has no permission to use the network.</p>
 
 <h2>3. What the app does not do</h2>
@@ -66,9 +71,8 @@ The app writes nothing to a server, because it has no permission to use the netw
   for the optional app lock. Your fingerprint, face or device PIN is checked by Android, not
   by RECEIPT, and the app never sees or stores it.</li>
   <li><strong>Background work</strong> (<code>WAKE_LOCK</code>,
-  <code>FOREGROUND_SERVICE</code>, <code>RECEIVE_BOOT_COMPLETED</code>): to finish imports you
-  started and to keep a watched folder working after a restart. This work reads only the
-  folders you chose.</li>
+  <code>FOREGROUND_SERVICE</code>, <code>RECEIVE_BOOT_COMPLETED</code>): to scan folders you
+  chose for new files, including after a restart. This work reads only the folders you chose.</li>
   <li><strong>Files</strong>: you pick every file or folder through the Android system file
   picker. RECEIPT can read only what you pick.</li>
 </ul>
@@ -87,7 +91,7 @@ export inside the app. Keep the export and its password safe.</p>
 
 <h2>7. Retention and deletion</h2>
 <p>Your data stays on your device until you delete it. Deleting a record moves it to the trash;
-emptying the trash removes it from the device. Uninstalling the app removes the archive and
+deleting records from the trash removes them from the device. Uninstalling the app removes the archive and
 the encryption keys. Because nothing is stored on a server, there is nothing for us to delete
 on your behalf.</p>
 
@@ -96,7 +100,7 @@ on your behalf.</p>
 knowingly store data from children.</p>
 
 <h2>9. Security</h2>
-<p>Records are encrypted at rest with AES-GCM keys generated in the Android Keystore. The
+<p>Records are encrypted at rest; the encryption keys are protected by the Android Keystore. The
 optional app lock uses your device biometrics or device credential. Exports are encrypted with
 a password you choose. No system is perfectly secure: a lost or unlocked device, a rooted
 device, or a password you reuse can expose data.</p>
@@ -114,7 +118,7 @@ version is released, and the effective date at the top changes. Material changes
 described in the app's release notes on Google Play.</p>
 
 <h2>12. Contact</h2>
-<p>Questions, requests or complaints: <strong>{{SUPPORT_EMAIL}}</strong>.</p>
+<p>Questions, requests or complaints: <strong>teckmillion17@gmail.com</strong>.</p>
 
 <hr>
 <footer>RECEIPT · Android · this page is the privacy policy referenced by the Google Play
